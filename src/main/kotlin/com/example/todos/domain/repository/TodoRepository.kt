@@ -6,6 +6,4 @@ import org.springframework.stereotype.Repository
 
 @Repository
 interface TodoRepository : JpaRepository<Todo, Long> {
-
-    fun findAllByDone(isDone: Boolean): List<Todo>
 }
